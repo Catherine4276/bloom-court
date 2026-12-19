@@ -1,0 +1,27 @@
+{
+  "name": "花庭 · Bloom Court",
+  "short_name": "花庭",
+  "description": "原创 2–4 人花砖桌游，与好友在线对弈或挑战 AI。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2eadb",
+  "theme_color": "#f2eadb",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
